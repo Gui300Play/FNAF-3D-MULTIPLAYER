@@ -1,6 +1,0 @@
-{
-  "name": "Freddy's Nightshift 3D",
-  "description": "Jogo 3D de terror multiplayer P2P em primeira pessoa inspirado em Five Nights at Freddy's 1 com Three.js e PeerJS.",
-  "requestFramePermissions": ["microphone"],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
